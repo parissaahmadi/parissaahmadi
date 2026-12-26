@@ -1,4 +1,4 @@
-[![PARISA TECH — Enterprise AI Engineering](./assets/parisa-tech-banner.png)](https://parisaahmadi.com)
+[![PARISA TECH — Enterprise AI Engineering](https://www.parisaahmadi.com/wp-content/uploads/2026/12/PARISA-TECH-GitHub-portfolio-banner.png)](https://parisaahmadi.com)
 
 # Parisa Ahmadi
 
