@@ -1,3 +1,5 @@
+[![PARISA TECH — Enterprise AI Engineering](./assets/parisa-tech-banner.svg)](https://parisaahmadi.com)
+
 # Parisa Ahmadi
 
 **AI Engineer & Enterprise AI Lead | AI Agents, LLMs & RAG | Intelligent Automation**
